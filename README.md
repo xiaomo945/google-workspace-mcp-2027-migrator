@@ -51,3 +51,7 @@ Run **`Google Workspace MCP 2027: Export Migration Plan, MCP Scaffold & SARIF`**
 
 ## Related Compliance Toolkits
 - **Full 2027 Developer & Compliance Toolkit Catalog**: [tryouraitools.com/kit/](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=gws_mcp_2027)
+
+## Feedback & Reviews
+
+Found a real issue caught before CI or production? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.google-workspace-mcp-2027-migrator&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
