@@ -7,6 +7,11 @@
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/google-workspace-mcp-2027-migrator](https://github.com/marketplace/actions/google-workspace-mcp-2027-migrator)
 - **Free Companion Web Tool**: [tryouraitools.com/kit/](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=gws_mcp_2027)
 
+```bash
+code --install-extension flyinghippo.google-workspace-mcp-2027-migrator
+```
+
+
 Prepare AI agents for Google's **Feb 1, 2027 Workspace AI Tools Addendum** directly inside Cursor, Windsurf, VSCodium, and VS Code with **100% local zero-upload static scanning**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
 | Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
